@@ -11,6 +11,7 @@ On this page you will see what other users see when they view your profile. Deta
 * Contact Number
 * Address
 * Email
+
 The options provided to you on your profile page are **Sign Out**, **Edit Profile** and **Visit the Home Page**.
 To visit the Home Page simply click the option Home
 To Log Out simply click the option Sign Out
