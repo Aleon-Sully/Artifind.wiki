@@ -2,15 +2,15 @@
 To view your profile page you must first login. 
 After going through the procedures provided above for Login you will automatically be redirected to your profile page.
 On this page you will see what other users see when they view your profile. Details seen are:
-•	Profile Picture
-•	Name
-•	Profession
-•	About You
-•	Skills
-•	Portfolio
-•	Contact Number
-•	Address
-•	Email
+* Profile Picture
+* Name
+* Profession
+* About You
+* Skills
+* Portfolio
+* Contact Number
+* Address
+* Email
 The options provided to you on your profile page are **Sign Out**, **Edit Profile** and **Visit the Home Page**.
 To visit the Home Page simply click the option Home
 To Log Out simply click the option Sign Out
